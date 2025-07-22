@@ -1,1 +1,2 @@
-Welcome to the cramirezpl-1902.github.io wiki!
+BIENVENID@ PROYECTO DE TALLER DE ELECTRONICA 2025-1
+PURIFICADOR DE AIRE 
