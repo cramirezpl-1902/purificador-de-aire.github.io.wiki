@@ -41,3 +41,5 @@ No incluye:
 -Monitoreo remoto vía Wi-Fi o app (se puede proponer como mejora futura)
 
 -Alimentación con baterías recargables o sistema autónomo de energía
+## Ruta / Roadmap del Proyecto
+<img width="615" height="123" alt="roadmap" src="https://github.com/user-attachments/assets/c643b672-fba3-4c89-b5c8-17315db5e03c" />
