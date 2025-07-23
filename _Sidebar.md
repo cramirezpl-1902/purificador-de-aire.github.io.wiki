@@ -1,0 +1,5 @@
+- [HOME](#https://github.com/cramirezpl-1902/cramirezpl-1902.github.io/wiki/pagina-1-home)
+- [Instalación](#https://github.com/cramirezpl-1902/cramirezpl-1902.github.io/wiki/pagina-2-contexto)
+- [Uso](#https://github.com/cramirezpl-1902/cramirezpl-1902.github.io/wiki/pagina-3-dise%C3%B1o-de-la-solucion)
+- [Contribuir](#https://github.com/cramirezpl-1902/cramirezpl-1902.github.io/wiki/pagina-4-dise%C3%B1o-e-implementacion)
+- [Licencia](#licencia)
