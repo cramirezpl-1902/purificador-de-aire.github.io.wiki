@@ -9,5 +9,3 @@ A pesar de ello, el proceso dejó importantes aprendizajes sobre el trabajo iter
 Para futuros desarrollos similares, se recomienda realizar pruebas exhaustivas de cada módulo de manera individual antes de proceder a la integración final, especialmente cuando se diseñan PCBs personalizadas. Además, es fundamental verificar cuidadosamente el ruteo de pistas, la orientación de componentes y las conexiones críticas del circuito en la etapa de diseño.
 
 También se sugiere dejar tiempo suficiente para iterar al menos una vez sobre la PCB, ya que es común encontrar errores en la primera versión. Finalmente, explorar sensores más estables o precalibrados, así como módulos de comunicación para monitoreo remoto, podría mejorar la confiabilidad y funcionalidad del sistema.
-
-
