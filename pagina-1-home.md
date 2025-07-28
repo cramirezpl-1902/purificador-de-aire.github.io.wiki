@@ -32,7 +32,8 @@ ESP32, sensores de gas, ventilación automática, sistema embebido, PCB, MQ-2, h
 
 ## Banner
 -Banner:
+![BANNER](https://github.com/user-attachments/assets/1c924f37-222e-4d2b-a6c2-d8924c32d1
 
 ## Video del proyecto
 -Video del proyecto
-[sistema de ventilacion](https://choosealicense.com/licenses/mit/)
+[video del proyecto](https://youtu.be/QRv0CnRphJU)
