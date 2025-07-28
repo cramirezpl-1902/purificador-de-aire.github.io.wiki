@@ -3,7 +3,7 @@
 ![diagrama de caja negra](https://github.com/user-attachments/assets/a271bb0e-c49a-4000-8f97-3bd62392d777)
 
 ## Diagramas tecnológicos
-<img width="739" height="338" alt="diagrama tegnologico" src="https://github.com/user-attachments/assets/88c82709-8c34-4726-995c-78cef43e4bac" />
+![diagramas tegnologicos](https://drive.google.com/file/d/11PUD-z0lFF1zxEOHrLZ6QwylUnWxv76l/view?usp=drive_link)
 
 ## Diagrama de flujo general del proyecto
 ![diagrama de flujo](https://github.com/user-attachments/assets/7a142cd2-7b1b-46ce-99fe-ad4b078d8f44)
